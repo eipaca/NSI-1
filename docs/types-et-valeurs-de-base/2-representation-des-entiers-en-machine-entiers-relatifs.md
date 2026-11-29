@@ -188,7 +188,7 @@ Par exemple, calculons −5 + 2 comme le ferait un ordinateur sur 4 bits :
 
 ### Encoder un entier négatif sur n bits
 
-Pour encoder un nombre négatif sur n bits, la machine effectue un calcul directement au niveau des bits pour ajouter $2^n$ à une valeur en complément à 2.
+Pour encoder un nombre négatif sur n bits, la machine effectue un calcul directement au niveau des bits pour lui ajouter $2^n$ en complément à 2.
 
 
 Observons d'abord ce qu'il se passe quand on inverse les bits d'un nombre binaire. C'est le « **complément à 1** » :
@@ -198,7 +198,7 @@ Observons d'abord ce qu'il se passe quand on inverse les bits d'un nombre binair
 
 On constate facilement qu'en ajoutant un nombre binaire à son complément à 1, le résultat est toujours un nombre binaire composé uniquement de 1 : $111...111_2$, autrement dit à $-1_{10}$.
 
-On en déduit, qu'en ajoutant 1 au complément à 1 d'un nombre binaire $x$ on obtient l'opposé de $x$, c'est-à-dire $-x$. C'est le « **complément à 2** »[^2.2] !
+On en déduit, qu'en ajoutant 1 au complément à 1 d'un nombre binaire $n$ on obtient son opposé, c'est-à-dire $-n$. C'est le « **complément à 2** »[^2.2] !
 
 - $5_{10}$  s'écrit 0101 en binaire sur 4 bits. Son complément à 1 est 1010,  son complément à 2 est 1011. On peut vérifier que 0101 + 1011 = 0000 sur 4 bits (le 1 au début disparait), 1011 est bien l'opposé de 5, c'est-àdire $-5_{10}$
 - $42_{10}$ s'écrit 0010 1010 en binaire  sur 8 bits. Son complément à 1 est 1101 0101, son complément à 2 est 1101 0110. On peut vérifier que 0010 1010 + 1101 0110 = 0000 0000 sur 8 bits (le 1 au début disparait), 1101 0110 est bien l'opposé de 42, c'est-à-dire $-42_{10}$.
