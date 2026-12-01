@@ -1,7 +1,7 @@
 # Dictionnaires (type `dict`)
 
 !!! abstract "Cours" 
-    Un **dictionnaire** est un ensemble **non-ordonné**[^3.1] d'éléments sous la forme **clé-valeur**, qui peuvent être **modifiés** (muables[^3.2]).
+    Un **dictionnaire** est un ensemble **non-ordonné**[^3.1] d'éléments sous la forme **clé-valeur**, qui peuvent être **modifiés** : le type est dit « muables » [^3.2].
 
     En Python les dictionnaires sont du type `dict`.
 
@@ -12,7 +12,7 @@
 
 ##	Création
 
-Un dictionnaire est déclaré par une série d'éléments sous la forme de couples **clé:  valeur** séparés par des virgules et le tout **encadré par des accolades** “{ }”.
+Un dictionnaire est déclaré par une série d'éléments sous la forme de couples **clé:  valeur** séparés par des virgules et le tout **encadré par des accolades** «`{ }`».
 
 Créons un dictionnaire de noms de pays et de leurs capitales :
 
@@ -175,7 +175,7 @@ Comme pour les tableaux, il est possible d'utiliser les méthodes `.pop()` et `.
     'Paris'
     ```
 
-- `d.clear()` supprime tous les éléments du dictionnaire :
+- `d.clear()` supprime tous les éléments du dictionnaire.
 
 [^3.3]: La clé dans `d.pop(cle)` est obligatoire, alors que pour les tableaux elle est facultative (par défaut le dernier élément est supprimé)
 
@@ -327,13 +327,13 @@ Les mêmes effets qu'avec les tableaux peuvent être observés quand on passe un
 Illustrons cela par deux fonctions `f(x)` et `g(x)` qui modifient simplement la valeur d'un paramètre `x` et appelons ces fonctions en passant des variables `a` (type `int`) et `d` (type `dict`) en paramètre : 
 
 
-=== "avec une variable de type \"immuable\""
+=== "avec une variable de type immuable"
     ``` py
     def f(x):
         x = 4	
     ```
 
-=== "avec une variable de type \"muable\""
+=== "avec une variable de type muable"
     ``` py
     def g(x):
         x[4] = 'quatre'
@@ -343,7 +343,7 @@ Appelons ces fonctions en passant des variables `a` et `d` en paramètre[^3.6] :
 
 [^3.6]: Les variables `a` et `d` pourraient s'appeler aussi `x` ce qui donnerait le même résultat.
 
-=== "avec une variable de type \"immuable\""
+=== "avec une variable de type immuable"
     ``` py
     >>> a = 1
     >>> f(a)
@@ -352,7 +352,7 @@ Appelons ces fonctions en passant des variables `a` et `d` en paramètre[^3.6] :
     ```
     La valeur de `a` n'a pas été modifiée par la fonction `f`.
     
-=== "avec une variable de type \"muable\""
+=== "avec une variable de type muable"
     ``` py
     >>> d = {1: 'un', 2: 'deux', 3: 'trois'}
     >>> g(d)
