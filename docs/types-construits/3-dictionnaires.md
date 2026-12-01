@@ -260,7 +260,7 @@ Ces méthodes `.keys()`, `.values()` et `.items()` permettent de parcourir facil
         print(cle) 
         print(d[cle])
     ```
-    Parcours les clés du dictionnaire, c'est la même chose que d'écrire  `for cle in d:`. Les valeurs sont obtenues avec `d[cle])`.
+    Parcours les clés du dictionnaire, c'est la même chose que d'écrire  `for cle in d:`. Les valeurs associées sont obtenues avec `d[cle]` ou `d.get(cle)`.
 
 === "Avec une boucle `for` et `.values()`"
     ``` py
