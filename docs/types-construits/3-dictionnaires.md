@@ -388,7 +388,7 @@ Utiliser un p-uplet nommé à la place améliore grandement la lisibilité du co
 
 ``` py
 >>> notes = {'Alice': 15, 'Bob': 12, 'Charlie': 17}
->>>notes['Bob']
+>>> notes['Bob']
 12
 ```
 
