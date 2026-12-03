@@ -312,7 +312,7 @@ où :
 
 [^3.3]: Sur 64 bits (11 bits d'exposant), le biais est 1023
 
-La valeur stockée est donc : $(-1)^{S} \times 1,mantisse \times 2^{exposant réel-127}$.
+La valeur stockée est donc : $(-1)^{S} \times 1,mantisse \times 2^{exposant_réel+127}$.
 
 
 Prenons par exemple 5,75 codé sur 32 bits. $5.75_{10}$ s'écrit en binaire $101.11_2 = 1.0111 \times  2^2$. On obtient :
