@@ -141,9 +141,9 @@ nav:
     #- Modalité de l'interaction homme-machine, évènements, boutons et formulaires: ihm-sur-web/1-modalite-evenements-interaction-utilisateur.md
     #- Interaction client-serveur, requête HTTP, méthodes GET et POST: ihm-sur-web/2-client-serveur-http-get-post.md
 
-  #- Architectures matérielles et systèmes d'exploitation:
-    #- architecture-materielles-et-systemes-d-exploitation/index.md
-    #- Modèle d'architecture séquentielle (von Neumann): architecture-materielles-et-systemes-d-exploitation/1-modele-architecture-sequentielle.md
+  - Architectures matérielles et systèmes d'exploitation:
+    - architecture-materielles-et-systemes-d-exploitation/index.md
+    - Modèle d'architecture séquentielle (von Neumann): architecture-materielles-et-systemes-d-exploitation/1-modele-architecture-sequentielle.md
     #- Réseaux: architecture-materielles-et-systemes-d-exploitation/2-reseaux.md
     #- Systèmes d'exploitation: architecture-materielles-et-systemes-d-exploitation/3-systemes-exploitation.md
     #- Périphériques d'E/S, Interface Homme Machine (IHM): architecture-materielles-et-systemes-d-exploitation/4-peripheriques-es-ihm.md
